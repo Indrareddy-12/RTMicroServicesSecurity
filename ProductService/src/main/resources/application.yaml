@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: ProductService
+
+
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1521:xe
+    username: MicroServices
+    password: system
+    driver-class-name: oracle.jdbc.OracleDriver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+
+server:
+  port: 8866
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+jwt:
+  secret-key: ef81149f1279aa12b926c45549f914a448cb9d96ab7af64ce799ad61a8028bc7
+
+

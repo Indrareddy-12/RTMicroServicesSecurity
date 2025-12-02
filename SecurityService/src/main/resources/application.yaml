@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: SecurityService
+server:
+  port: 7766
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+jwt:
+  secret-key: ef81149f1279aa12b926c45549f914a448cb9d96ab7af64ce799ad61a8028bc7
